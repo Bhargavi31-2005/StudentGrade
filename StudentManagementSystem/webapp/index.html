@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎓 Student Management System</h1>
+  <p>Java &bull; JDBC &bull; MySQL &bull; HTML &bull; CSS &bull; JavaScript</p>
+</header>
+
+<main>
+  <section class="form-section">
+    <h2 id="form-title">Add New Student</h2>
+    <form id="student-form">
+      <input type="hidden" id="student-id">
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required placeholder="e.g. Aarav Sharma">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required placeholder="e.g. aarav@example.com">
+
+      <label for="phone">Phone</label>
+      <input type="text" id="phone" placeholder="e.g. 9876543210">
+
+      <label for="course">Course</label>
+      <input type="text" id="course" required placeholder="e.g. Computer Science">
+
+      <div class="form-buttons">
+        <button type="submit" id="submit-btn">Add Student</button>
+        <button type="button" id="cancel-btn" class="secondary" style="display:none;">Cancel</button>
+      </div>
+    </form>
+    <p id="status-message"></p>
+  </section>
+
+  <section class="table-section">
+    <h2>All Students</h2>
+    <button id="refresh-btn">⟳ Refresh</button>
+    <table id="students-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Course</th>
+          <th>Enrolled</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="students-body">
+        <!-- Populated by JavaScript -->
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <p>Student Management System &copy; 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

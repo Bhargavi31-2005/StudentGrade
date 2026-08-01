@@ -1,0 +1,18 @@
+# Compiled classes
+out/
+*.class
+
+# MySQL Connector jar (download separately per README - don't commit large binaries)
+lib/*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db

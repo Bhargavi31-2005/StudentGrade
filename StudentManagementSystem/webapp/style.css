@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+header p {
+  opacity: 0.85;
+  font-size: 14px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+@media (min-width: 900px) {
+  main {
+    grid-template-columns: 320px 1fr;
+    align-items: start;
+  }
+}
+
+section {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2c8dd8;
+}
+
+.form-buttons {
+  margin-top: 18px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background: #2c8dd8;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+button:hover {
+  background: #2472b3;
+}
+
+button.secondary {
+  background: #aaa;
+}
+
+button.secondary:hover {
+  background: #888;
+}
+
+#refresh-btn {
+  margin-bottom: 15px;
+  background: #6c757d;
+}
+
+#refresh-btn:hover {
+  background: #565e64;
+}
+
+#status-message {
+  margin-top: 12px;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+#status-message.success { color: #1b8a3d; }
+#status-message.error { color: #c0392b; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th, td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f0f2f5;
+  color: #444;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+tr:hover {
+  background: #fafcff;
+}
+
+.action-btn {
+  padding: 5px 10px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.edit-btn { background: #f0ad4e; }
+.edit-btn:hover { background: #d9942a; }
+
+.delete-btn { background: #d9534f; }
+.delete-btn:hover { background: #c9302c; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #999;
+  font-size: 12px;
+}
